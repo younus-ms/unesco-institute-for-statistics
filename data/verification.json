@@ -1,0 +1,750 @@
+{
+ "checked_at": "2026-12-26T18:04:16Z",
+ "raw_vs_rendered": {
+  "passed": 45,
+  "total": 45,
+  "results": [
+   {
+    "code": "CR.1",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 96.76439666748047,
+    "app_rendered": 96.8,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1",
+    "country": "EGY",
+    "year": 2000,
+    "raw_csv": 81.05,
+    "app_rendered": 81.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1",
+    "country": "ZAF",
+    "year": 2026,
+    "raw_csv": 98.22535705566406,
+    "app_rendered": 98.2,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.2",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 91.72534942626953,
+    "app_rendered": 91.7,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.3",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 79.28829956054688,
+    "app_rendered": 79.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.3",
+    "country": "PSE",
+    "year": 2020,
+    "raw_csv": 63.34519195556641,
+    "app_rendered": 63.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.MOD.1",
+    "country": "EGY",
+    "year": 2025,
+    "raw_csv": 96.3499984741211,
+    "app_rendered": 96.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.MOD.3",
+    "country": "MAR",
+    "year": 2015,
+    "raw_csv": 23.19000053405762,
+    "app_rendered": 23.2,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "ROFST.1.CP",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 3.514389991760254,
+    "app_rendered": 3.5,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "ROFST.1.CP",
+    "country": "MAR",
+    "year": 2020,
+    "raw_csv": 0.476720005273819,
+    "app_rendered": 0.5,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "ROFST.3.CP",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 30.03125,
+    "app_rendered": 30.0,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "ROFST.MOD.2",
+    "country": "EGY",
+    "year": 2010,
+    "raw_csv": 20.10000038146973,
+    "app_rendered": 20.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "NER.02.CP",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 26.83456039428711,
+    "app_rendered": 26.8,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "NERA.AGM1.CP",
+    "country": "JOR",
+    "year": 2017,
+    "raw_csv": 60.419189453125,
+    "app_rendered": 60.4,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "GER.5T8",
+    "country": "EGY",
+    "year": 2025,
+    "raw_csv": 41.83300018310547,
+    "app_rendered": 41.8,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "GER.5T8",
+    "country": "TUN",
+    "year": 2000,
+    "raw_csv": 18.24727058410645,
+    "app_rendered": 18.2,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "LR.AG15T24",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 96.4800033569336,
+    "app_rendered": 96.5,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "LR.AG15T99",
+    "country": "SAU",
+    "year": 2020,
+    "raw_csv": 97.58999633789062,
+    "app_rendered": 97.6,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "PTRHC.1",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 31.88435935974121,
+    "app_rendered": 31.9,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "PTRHC.2T3",
+    "country": "JOR",
+    "year": 2018,
+    "raw_csv": 12.26126956939697,
+    "app_rendered": 12.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "TRTP.1",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 87.1187973022461,
+    "app_rendered": 87.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "QUTPIS6.1",
+    "country": "EGY",
+    "year": 2022,
+    "raw_csv": 63.12641143798828,
+    "app_rendered": 63.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "XGDP.FSGOV",
+    "country": "EGY",
+    "year": 2008,
+    "raw_csv": 3.760829925537109,
+    "app_rendered": 3.76,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "code": "XGOVEXP.IMF",
+    "country": "MAR",
+    "year": 2020,
+    "raw_csv": 24.15809399,
+    "app_rendered": 24.16,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "code": "READ.PRIMARY",
+    "country": "EGY",
+    "year": 2023,
+    "raw_csv": 34.09,
+    "app_rendered": 34.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "MATH.LOWERSEC",
+    "country": "EGY",
+    "year": 2019,
+    "raw_csv": 26.83766816275232,
+    "app_rendered": 26.8,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1.Q1",
+    "country": "EGY",
+    "year": 2023,
+    "raw_csv": 91.23636627197266,
+    "app_rendered": 91.2,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1.Q5",
+    "country": "EGY",
+    "year": 2023,
+    "raw_csv": 97.4554672241211,
+    "app_rendered": 97.5,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1.GPIA",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 1.010390043258667,
+    "app_rendered": 1.01,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "code": "YEARS.FC.FREE.1T3",
+    "country": "EGY",
+    "year": 2025,
+    "raw_csv": 12.0,
+    "app_rendered": 12.0,
+    "decimals": 0,
+    "pass": true
+   },
+   {
+    "code": "SCHBSP.1.WCOMPUT",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 78.4485092163086,
+    "app_rendered": 78.4,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "LR.AG15T24.F",
+    "country": "EGY",
+    "year": 2024,
+    "raw_csv": 96.41999816894531,
+    "app_rendered": 96.4,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "SCHBSP.1.WINTERN",
+    "country": "EGY",
+    "year": 2019,
+    "raw_csv": 71.27625274658203,
+    "app_rendered": 71.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "SCHBSP.1.WINTERN",
+    "country": "EGY",
+    "year": 2023,
+    "raw_csv": 30.41058921813965,
+    "app_rendered": 30.4,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "SCHBSP.1.WCOMPUT",
+    "country": "EGY",
+    "year": 2019,
+    "raw_csv": 94.72969055175781,
+    "app_rendered": 94.7,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "PTRHC.1",
+    "country": "EGY",
+    "year": 2018,
+    "raw_csv": 24.64160919189453,
+    "app_rendered": 24.6,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "PTRHC.2T3",
+    "country": "EGY",
+    "year": 2021,
+    "raw_csv": 12.99172973632813,
+    "app_rendered": 13.0,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.3.Q1",
+    "country": "EGY",
+    "year": 2015,
+    "raw_csv": 45.73999999999999,
+    "app_rendered": 45.7,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "CR.1.Q1",
+    "country": "EGY",
+    "year": 2005,
+    "raw_csv": 63.07461166381836,
+    "app_rendered": 63.1,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "LR.AG15T99",
+    "country": "EGY",
+    "year": 2017,
+    "raw_csv": 71.16999816894531,
+    "app_rendered": 71.2,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "AIR.1.GLAST",
+    "country": "EGY",
+    "year": 2000,
+    "raw_csv": 87.26148223876953,
+    "app_rendered": 87.3,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "ROFST.3.CP",
+    "country": "EGY",
+    "year": 2014,
+    "raw_csv": 33.62413024902344,
+    "app_rendered": 33.6,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "NER.02.CP",
+    "country": "EGY",
+    "year": 2000,
+    "raw_csv": 9.041600227355957,
+    "app_rendered": 9.0,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "code": "YEARS.FC.COMP.1T3",
+    "country": "EGY",
+    "year": 2014,
+    "raw_csv": 9.0,
+    "app_rendered": 9.0,
+    "decimals": 0,
+    "pass": true
+   },
+   {
+    "code": "MATH.LOWERSEC",
+    "country": "EGY",
+    "year": 2007,
+    "raw_csv": 21.10256745261591,
+    "app_rendered": 21.1,
+    "decimals": 1,
+    "pass": true
+   }
+  ]
+ },
+ "api_vs_raw": {
+  "passed": 8,
+  "total": 8,
+  "results": [
+   {
+    "code": "CR.1",
+    "country": "EGY",
+    "year": 2024,
+    "api": 96.76439666748047,
+    "raw_csv": 96.76439666748047,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=CR.1&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "CR.3",
+    "country": "EGY",
+    "year": 2024,
+    "api": 79.28829956054688,
+    "raw_csv": 79.28829956054688,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=CR.3&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "ROFST.3.CP",
+    "country": "EGY",
+    "year": 2024,
+    "api": 30.03125,
+    "raw_csv": 30.03125,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=ROFST.3.CP&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "GER.5T8",
+    "country": "EGY",
+    "year": 2025,
+    "api": 41.83300018310547,
+    "raw_csv": 41.83300018310547,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=GER.5T8&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "PTRHC.1",
+    "country": "EGY",
+    "year": 2024,
+    "api": 31.88435935974121,
+    "raw_csv": 31.88435935974121,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=PTRHC.1&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "LR.AG15T24",
+    "country": "EGY",
+    "year": 2024,
+    "api": 96.4800033569336,
+    "raw_csv": 96.4800033569336,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=LR.AG15T24&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "XGDP.FSGOV",
+    "country": "EGY",
+    "year": 2008,
+    "api": 3.760829925537109,
+    "raw_csv": 3.760829925537109,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=XGDP.FSGOV&geoUnit=EGY",
+    "pass": true
+   },
+   {
+    "code": "CR.1.Q1",
+    "country": "EGY",
+    "year": 2023,
+    "api": 91.23636627197266,
+    "raw_csv": 91.23636627197266,
+    "url": "https://api.uis.unesco.org/api/public/data/indicators?indicators=CR.1.Q1&geoUnit=EGY",
+    "pass": true
+   }
+  ]
+ },
+ "derived_vs_rendered": {
+  "passed": 21,
+  "total": 21,
+  "results": [
+   {
+    "card": 17,
+    "figure": "100 - CR.1(EGY,2024)",
+    "expected": 3.2356033325195312,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 18,
+    "figure": "AIR.1.GLAST(2024) - CR.1(2024)",
+    "expected": 1.4456710815429688,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 19,
+    "figure": "NER.02.CP(2024) / CR.1(2024) * 100",
+    "expected": 27.731853159278135,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 19,
+    "figure": "NER.02.CP(2024) - NER.02.CP(1999)",
+    "expected": 18.430320739746094,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 20,
+    "figure": "(100 - CR.1(2024)) / 6",
+    "expected": 0.5392672220865885,
+    "decimals": 3,
+    "pass": true
+   },
+   {
+    "card": 37,
+    "figure": "(MATH.LOWERSEC(2019) - MATH.LOWERSEC(2007)) / 12",
+    "expected": 0.47792505917803396,
+    "decimals": 3,
+    "pass": true
+   },
+   {
+    "card": 48,
+    "figure": "PTRHC.1(2024) - PTRHC.1(2018)",
+    "expected": 7.24275016784668,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 49,
+    "figure": "PTRHC.2T3(2024) - PTRHC.2T3(2018)",
+    "expected": 12.104640007019048,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 50,
+    "figure": "TRTP.1(2024) - QUTPIS6.1(2022)",
+    "expected": 23.992385864257812,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 62,
+    "figure": "XGDP.FSGOV(2008) - XGDP.FSGOV(1982)",
+    "expected": -1.8474702835083012,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 64,
+    "figure": "(CR.3(2014) - CR.3(2000)) / 14",
+    "expected": 0.9659024265834262,
+    "decimals": 3,
+    "pass": true
+   },
+   {
+    "card": 79,
+    "figure": "CR.3.Q5(2023) - CR.3.Q1(2023)",
+    "expected": 29.64214324951172,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 80,
+    "figure": "CR.1.Q1(2023) - CR.3.Q1(2023)",
+    "expected": 31.187545776367188,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 81,
+    "figure": "CR.1.Q1(2023) - CR.1.Q1(2005)",
+    "expected": 28.161754608154297,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 95,
+    "figure": "CR.3(2024) + ROFST.3.CP(2024)",
+    "expected": 109.31954956054688,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "card": 96,
+    "figure": "ROFST.MOD.3(2024) - ROFST.3.CP(2024)",
+    "expected": -6.33124923706055,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "card": 100,
+    "figure": "SCHBSP.1.WCOMPUT(2024) - SCHBSP.1.WCOMPUT(2010)",
+    "expected": -7.900382995605469,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 101,
+    "figure": "SCHBSP.1.WINTERN(2023) - SCHBSP.1.WINTERN(2019)",
+    "expected": -40.86566352844238,
+    "decimals": 1,
+    "pass": true
+   },
+   {
+    "card": 102,
+    "figure": "SCHBSP.1.WCOMPUT(2024) - SCHBSP.1.WINTERN(2024)",
+    "expected": 45.9344596862793,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 104,
+    "figure": "100 - SCHBSP.1.WINTERN(EGY,2024)",
+    "expected": 67.4859504699707,
+    "decimals": 2,
+    "pass": true
+   },
+   {
+    "card": 105,
+    "figure": "(80 - SCHBSP.1.WINTERN(2024)) / 6",
+    "expected": 7.91432507832845,
+    "decimals": 3,
+    "pass": true
+   }
+  ]
+ },
+ "render_scan": {
+  "problems": [],
+  "selftest": {
+   "errors": [],
+   "steps": 248,
+   "langs": {
+    "ar": {
+     "screens": {
+      "overview": {
+       "chars": 17143,
+       "charts": 1,
+       "tables": 1,
+       "expl": 12
+      },
+      "series": {
+       "chars": 9460,
+       "charts": 1,
+       "tables": 1,
+       "expl": 7
+      },
+      "compare": {
+       "chars": 5944,
+       "charts": 1,
+       "tables": 1,
+       "expl": 6
+      },
+      "simulate": {
+       "chars": 5854,
+       "charts": 1,
+       "tables": 1,
+       "expl": 6
+      },
+      "analyses": {
+       "chars": 151477,
+       "charts": 0,
+       "tables": 53,
+       "expl": 107
+      },
+      "sources": {
+       "chars": 27349,
+       "charts": 0,
+       "tables": 1,
+       "expl": 5
+      }
+     },
+     "analyses": 105,
+     "details": 105,
+     "charts": 4,
+     "tables": 58,
+     "empty": []
+    },
+    "en": {
+     "screens": {
+      "overview": {
+       "chars": 20084,
+       "charts": 1,
+       "tables": 1,
+       "expl": 12
+      },
+      "series": {
+       "chars": 11406,
+       "charts": 1,
+       "tables": 1,
+       "expl": 7
+      },
+      "compare": {
+       "chars": 7361,
+       "charts": 1,
+       "tables": 1,
+       "expl": 6
+      },
+      "simulate": {
+       "chars": 7819,
+       "charts": 1,
+       "tables": 1,
+       "expl": 6
+      },
+      "analyses": {
+       "chars": 189600,
+       "charts": 0,
+       "tables": 53,
+       "expl": 107
+      },
+      "sources": {
+       "chars": 32234,
+       "charts": 0,
+       "tables": 1,
+       "expl": 5
+      }
+     },
+     "analyses": 105,
+     "details": 105,
+     "charts": 4,
+     "tables": 58,
+     "empty": []
+    }
+   },
+   "counts": {
+    "analyses": 105,
+    "sections": 7,
+    "indicators": 54,
+    "countries": 10
+   }
+  }
+ }
+}
